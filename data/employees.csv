@@ -1,0 +1,6 @@
+external_id,first_name,last_name,email,hourly_rate,active
+E-1001,Ada,Lovelace,ada@example.com,15.25,true
+E-1002,Grace,Hopper,GRACE@EXAMPLE.COM,18.00,true
+E-1003,Alan,Turing,,21.10,false
+E-1004,,BadRow,test@example.com,12.00,true
+E-1005,No,Rate,rate@example.com,-5.00,true
